@@ -1,6 +1,6 @@
 [project]
-name = "code-ninja"
-version = "0.1.14"
+name = "Code-ninja"
+version = "0.1.20"
 description = "Code-ninja is the error handler library and help to detect the error and after detect the error give the solution of error."
 authors = [{ name = "Asad Maqbool", email = "asadmaqbool639@gmail.com" }]
 readme = "README.md"

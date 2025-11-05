@@ -1,8 +1,9 @@
-from CodeZen import catch
+from code_ninja import catch
 
 @catch
-def import_something():
-    import not_a_real_module  
-    return True
+def cause_type_error():
+    result = str(5) + 'hello'
+    return result
 
-print(import_something())
+cause_type_error()
+
